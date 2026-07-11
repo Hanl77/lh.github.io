@@ -1,0 +1,142 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: #444;
+  font-family: "Source Sans 3", "Segoe UI", sans-serif;
+  background: #fff;
+}
+
+a {
+  color: #3aa2d6;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.page {
+  display: grid;
+  grid-template-columns: 220px minmax(0, 760px);
+  column-gap: 70px;
+  justify-content: center;
+  align-items: start;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 34px 28px 60px;
+}
+
+.sidebar {
+  position: sticky;
+  top: 28px;
+  width: 220px;
+}
+
+.profile-photo-wrap {
+  width: 176px;
+  margin: 0 0 16px;
+}
+
+.profile-photo {
+  display: block;
+  width: 100%;
+  border-radius: 999px;
+  border: 1px solid #e8e8e8;
+}
+
+.sidebar h1 {
+  margin: 0;
+  color: #3f464d;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.name-cn {
+  margin: 4px 0 12px;
+  color: #666;
+  font-size: 16px;
+}
+
+.sidebar-role,
+.sidebar-affiliation {
+  margin: 0 0 12px;
+  color: #555;
+  font-size: 15px;
+  line-height: 1.45;
+}
+
+.sidebar-list {
+  margin: 18px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.sidebar-list li {
+  margin: 0 0 10px;
+  color: #555;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.main-content {
+  width: 100%;
+}
+
+.section {
+  margin-bottom: 28px;
+}
+
+.section h2 {
+  margin: 0 0 12px;
+  color: #444b52;
+  font-family: "Merriweather", "Times New Roman", serif;
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.section p,
+.simple-list li,
+.news-list li,
+.footer p {
+  margin: 0 0 10px;
+  color: #555;
+  font-size: 17px;
+  line-height: 1.65;
+}
+
+.news-list,
+.simple-list {
+  margin: 0;
+  padding-left: 22px;
+}
+
+.news-list li,
+.simple-list li {
+  margin-bottom: 8px;
+}
+
+.footer {
+  margin-top: 36px;
+  padding-top: 12px;
+  border-top: 1px solid #e6e6e6;
+}
+
+@media (max-width: 900px) {
+  .page {
+    grid-template-columns: 1fr;
+    row-gap: 28px;
+    padding: 24px 18px 40px;
+  }
+
+  .sidebar {
+    position: static;
+    width: auto;
+  }
+
+  .profile-photo-wrap {
+    width: 150px;
+  }
+}
